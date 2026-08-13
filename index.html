@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti, bajo la luna</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Cielo de fondo, siempre presente -->
+<div class="sky">
+  <div class="aurora" aria-hidden="true">
+    <div class="aurora-layer aurora-1"></div>
+    <div class="aurora-layer aurora-2"></div>
+    <div class="aurora-layer aurora-3"></div>
+  </div>
+  <div class="stars"></div>
+  <div class="moon"></div>
+  <div class="bats-layer" id="bats-layer"></div>
+</div>
+
+<!-- ESCENA 1: Portada / envoltorio -->
+<section id="scene-cover" class="scene scene-cover">
+  <div class="cover-content">
+    <p class="eyebrow">Mi craxkera</p>
+    <h1 class="title-gothic">Yareee?</h1>
+    <button id="open-letter" class="envelope-btn" aria-label="Abrir la carta">
+      <svg viewBox="0 0 100 60" class="envelope-svg">
+        <path class="env-body" d="M5,10 L95,10 L95,55 L5,55 Z"/>
+        <path class="env-flap" d="M5,10 L50,38 L95,10"/>
+        <g class="wax-seal">
+          <circle cx="50" cy="32" r="10"/>
+        </g>
+      </svg>
+      <span>Toca para abrir</span>
+    </button>
+  </div>
+</section>
+
+<!-- ESCENA 2: La carta -->
+<section id="scene-letter" class="scene scene-letter hidden">
+  <div class="letter-card">
+    <div class="bat-ornament top" aria-hidden="true">🦇</div>
+    <p class="letter-heading">Para ti</p>
+    <div class="letter-body">
+      <p>Hay noches en las que me acuerdo de lo perfecta que eres y solo pienso que siempre quiero tener una noche mas contigo. Y en cada cancion de amor o cuando escuchamos musica juntos, es cuando mas la siento a mi lado sin importar la distancia, como si los miles de kilometros se volvieran nada mas unos centimetros.</p>
+      <p>Contigo todo se siente como escuchar una cancion perfecta por primera vez y senti ese flechazo en el centro.</p>
+      <p>Quiero que sepa algo, sin adornos ni vueltas, usted es muy importante para mí. Yo no se como en tan poco tiempo puedo querer y amarla tanto porque no es algo normal en mi, siempre viendola reflejada en los murcielagos que tanto me gustan.</p>
+      <p>Esta vez si traicione a C.R.O y a Fazzini, porque yo voy tras de ti, mato y muero solo por ti.</p>
+      <p>Te amo mucho y quiero que sea mi "G", mi craxkera, mi morena, mi reina, mi beso amargo, mi perla, mi pantera, mi bandida, mi bardera, mi ameri, mi pastel con nutella, mi pucca.</p>
+      <p class="letter-signature">Y lo mas importante…</p>
+    </div>
+    <div class="bat-ornament bottom" aria-hidden="true">🦇</div>
+    <button id="continue-btn" class="continue-btn">Sigue leyendo</button>
+  </div>
+</section>
+
+<!-- ESCENA 3: La pregunta -->
+<section id="scene-question" class="scene scene-question hidden">
+  <div class="heart-formation" id="heart-formation" aria-hidden="true"></div>
+  <div class="question-content" id="question-content">
+    <h2 class="question-text">¿Quieres ser mi novia?</h2>
+    <h4 class="question-text">Vos decime si o no</h4>
+    <div class="buttons-row">
+      <button id="btn-yes" class="btn-yes">Sí quiero 🦇</button>
+      <button id="btn-no" class="btn-no">No</button>
+    </div>
+  </div>
+</section>
+
+<!-- ESCENA 4: Celebración -->
+<section id="scene-celebration" class="scene scene-celebration hidden">
+  <div class="celebration-content">
+    <h2 class="celebration-title">🦇Sabía que diría que si🦇</h2>
+    <p class="celebration-text">Gracias por ser tan perfecta.<br>Te amo, mi primer "Te amo" ahora oficialmente bajo la luna. 🦇🖤</p>
+  </div>
+  <div class="hearts-layer" id="hearts-layer"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
